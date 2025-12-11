@@ -19,4 +19,4 @@ class Digit_Classifier(nn.Module):
         x = self.fc3(x)
         return x 
     
-    
+
